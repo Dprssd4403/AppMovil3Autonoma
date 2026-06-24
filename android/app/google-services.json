@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "792234824267",
+    "firebase_url": "https://test3-4c57e-default-rtdb.europe-west1.firebasedatabase.app",
+    "project_id": "test3-4c57e",
+    "storage_bucket": "test3-4c57e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:792234824267:android:a42ffc8d294ed030a833ce",
+        "android_client_info": {
+          "package_name": "com.example.app_12"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCdKup23bFrvLJ04MTkCSoSJxW7V5M_r20"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
