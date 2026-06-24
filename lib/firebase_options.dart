@@ -50,22 +50,21 @@ class DefaultFirebaseOptions {
   }
 
   static const FirebaseOptions web = FirebaseOptions(
-    apiKey: 'AIzaSyCAS8Tpm6CRQE7h-0-qHIbg04OpO1VcqZg',
-    appId: '1:193106600716:web:2a45333498c5d6846c1f29',
-    messagingSenderId: '193106600716',
-    projectId: 'app12-c563a',
-    authDomain: 'app12-c563a.firebaseapp.com',
-    databaseURL: 'https://app12-c563a-default-rtdb.firebaseio.com',
-    storageBucket: 'app12-c563a.firebasestorage.app',
-    measurementId: 'G-TMCBMWFN9B',
+    apiKey: 'AIzaSyDwZAZK8AHam_cA--aO-nBuoiH_vcTAf9U',
+    appId: '1:254687779892:web:33c25323fb228759bd3e61',
+    messagingSenderId: '254687779892',
+    projectId: 'appmoviles3-7d6f2',
+    authDomain: 'appmoviles3-7d6f2.firebaseapp.com',
+    databaseURL: 'https://appmoviles3-7d6f2-default-rtdb.firebaseio.com',
+    storageBucket: 'appmoviles3-7d6f2.firebasestorage.app',
   );
 
   static const FirebaseOptions android = FirebaseOptions(
-    apiKey: 'AIzaSyBLbFu5zVi3eFhu4PBbYXKrYtY61fOUrAg',
-    appId: '1:193106600716:android:fbe8a2bc5fec586f6c1f29',
-    messagingSenderId: '193106600716',
-    projectId: 'app12-c563a',
-    databaseURL: 'https://app12-c563a-default-rtdb.firebaseio.com',
-    storageBucket: 'app12-c563a.firebasestorage.app',
+    apiKey: 'AIzaSyBixWmqTc3_tQQiEM-A03IzxmmXH33-uEw',
+    appId: '1:254687779892:android:cccae53d8dfc5048bd3e61',
+    messagingSenderId: '254687779892',
+    projectId: 'appmoviles3-7d6f2',
+    databaseURL: 'https://appmoviles3-7d6f2-default-rtdb.firebaseio.com',
+    storageBucket: 'appmoviles3-7d6f2.firebasestorage.app',
   );
 }

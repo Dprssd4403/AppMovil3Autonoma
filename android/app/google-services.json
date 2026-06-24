@@ -1,14 +1,14 @@
 {
   "project_info": {
-    "project_number": "193106600716",
-    "firebase_url": "https://app12-c563a-default-rtdb.firebaseio.com",
-    "project_id": "app12-c563a",
-    "storage_bucket": "app12-c563a.firebasestorage.app"
+    "project_number": "254687779892",
+    "firebase_url": "https://appmoviles3-7d6f2-default-rtdb.firebaseio.com",
+    "project_id": "appmoviles3-7d6f2",
+    "storage_bucket": "appmoviles3-7d6f2.firebasestorage.app"
   },
   "client": [
     {
       "client_info": {
-        "mobilesdk_app_id": "1:193106600716:android:fbe8a2bc5fec586f6c1f29",
+        "mobilesdk_app_id": "1:254687779892:android:cccae53d8dfc5048bd3e61",
         "android_client_info": {
           "package_name": "com.example.app_12"
         }
@@ -16,7 +16,7 @@
       "oauth_client": [],
       "api_key": [
         {
-          "current_key": "AIzaSyBLbFu5zVi3eFhu4PBbYXKrYtY61fOUrAg"
+          "current_key": "AIzaSyBixWmqTc3_tQQiEM-A03IzxmmXH33-uEw"
         }
       ],
       "services": {
