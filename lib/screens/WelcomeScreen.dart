@@ -10,7 +10,7 @@ class Welcomescreen extends StatelessWidget {
         decoration: BoxDecoration(
           image: DecorationImage(
             image: 
-            NetworkImage("https://4kwallpapers.com/images/walls/thumbs_2t/26357.jpg"),
+            NetworkImage("https://4kwallpapers.com/images/walls/thumbs_2t/7712.jpg"),
             fit: BoxFit.cover
             )
         ),
