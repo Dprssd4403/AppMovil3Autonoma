@@ -33,29 +33,6 @@ Widget formulario(context) {
   );
 }
 
-//FIREBASE
-/*
-Future<void> login(context, correo, contrasenia) async {
-  try {
-    final credential = await FirebaseAuth.instance.signInWithEmailAndPassword(
-      email: correo.text,
-      password: contrasenia.text,
-    );
-
-    Navigator.pushNamed(context, "/guardar");
-
-
-
-  } on FirebaseAuthException catch (e) {
-    if (e.code == 'user-not-found') {
-      print('No user found for that email.');
-    } else if (e.code == 'wrong-password') {
-      print('Wrong password provided for that user.');
-    }
-  }
-}
-*/
-
 Future<void> login(context, correo, contrasenia) async {
   final AuthResponse res = await supabase.auth.signInWithPassword(
     email: correo.text,
